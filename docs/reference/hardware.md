@@ -16,6 +16,10 @@ Status labels: **Verified** (tested or read from the board of the reference unit
 | Panel PCB label | `P3.75-2121-32S-64X64-V1.2`, dated `2018.10.14` | Verified |
 | Firmware string | `EXYW-A#GGMJXZ_V2.7.4#V08` (see [Factory firmware](#factory-firmware)) | Verified |
 
+![Front of the 64 × 64 LED panel, switched off: a black grid of square LED windows](../images/panel-front.jpg)
+
+*The front of the panel, switched off.*
+
 You can read the firmware string without opening the backpack. Run `ledpack info`, or run `ledpack idscreen on` to show it on the panel.
 
 The same panel PCB also appears in a later revision, `V1.5` dated `2020.09.24`, in seller photos. That product has a different controller board. The protocol and the driver in this repository may not work with it (Inferred).
@@ -46,6 +50,10 @@ The same panel PCB also appears in a later revision, `V1.5` dated `2020.09.24`, 
 
 The controller board is the small board on the back of the panel.
 
+![Controller board EX-YW-V01S02 with numbered parts: U4 Wi-Fi module AFW121T (RTL8710BX), U5 MCU GD32F105RBT6, U7 16 MB SPI flash GD25Q127, Y1 12 MHz crystal, J5 and J4 headers, status LEDs, log UART pads of the Wi-Fi module and SW1](../images/controller-board.jpg)
+
+*The controller board EX-YW-V01S02, with the device-ID sticker removed from the Wi-Fi module.*
+
 | Ref. | Part | Key specifications | Status |
 |---|---|---|---|
 | U5 | GigaDevice GD32F105RBT6 (the MCU) | ARM Cortex-M3 up to 108 MHz, 128 KB flash, 64 KB SRAM, LQFP-64. Marking `GD32F105 RBT6`, date code `AJ1948` | Verified (marking); Datasheet (specs) |
@@ -68,6 +76,10 @@ The Wi-Fi module's antenna pin connects to a thin coax cable that leads to the a
 ## Panel components
 
 The panel's rear side carries the following parts. The drivers are labeled UR1-8, UG1-8 and UB1-8 (columns) and Q1-Q8 (rows).
+
+![Back of the LED panel P3.75-2121-32S-64X64-V1.2 with labels: 24 ICN2037BP column drivers in 8 groups of 3, 8 TC7258GN row drivers, U1 and U2 buffers (probably SM245T), U3 SM74HC04, the controller board, the 5 V input pads and the antenna](../images/panel-back.jpg)
+
+*The back of the panel, with the controller board at the bottom left. The device-ID sticker is masked.*
 
 | Part | Quantity | Function | Key specifications | Status |
 |---|---|---|---|---|

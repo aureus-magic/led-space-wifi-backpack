@@ -4,6 +4,13 @@ All notable changes to this project are documented in this file.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project
 uses [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Added
+
+- Labeled photos of the controller board and of the front and back of the panel, in
+  the README and on the [Hardware](docs/reference/hardware.md) page.
+
 ## [0.9.0] - 2026-12-11
 
 First public release.
@@ -29,4 +36,5 @@ First public release.
 - Documentation: tutorial, how-to guides, reference (command line, Python API, network
   protocol, program format, hardware) and explanation pages.
 
+[Unreleased]: https://github.com/aureus-magic/led-space-wifi-backpack/compare/v0.9.0...HEAD
 [0.9.0]: https://github.com/aureus-magic/led-space-wifi-backpack/releases/tag/v0.9.0

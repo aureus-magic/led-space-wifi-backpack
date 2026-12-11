@@ -37,6 +37,13 @@ To check without opening the backpack: switch it on, look for a Wi-Fi network th
 with `YS`, join it and run `ledpack info`. See [Hardware](docs/reference/hardware.md) for
 more identification details.
 
+<p>
+  <img src="docs/images/controller-board.jpg" alt="Controller board EX-YW-V01S02 with a GD32F105RBT6 MCU, an AFW121T (RTL8710BX) Wi-Fi module and a 16 MB SPI flash, with numbered parts" width="490">
+  <img src="docs/images/panel-back.jpg" alt="Back of the 64 × 64 LED panel P3.75-2121-32S-64X64-V1.2 with labeled parts and the EX-YW-V01S02 controller board" width="300">
+</p>
+
+*The controller board and the back of the panel. Details: [Hardware](docs/reference/hardware.md).*
+
 **Not covered:**
 
 - **Bluetooth backpacks.** Many backpacks with Yanse electronics use Bluetooth LE instead of

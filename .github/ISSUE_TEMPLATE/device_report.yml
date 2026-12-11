@@ -1,0 +1,36 @@
+name: Device report
+description: Share results from your backpack, especially another firmware, board or panel revision.
+labels: ["hardware report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not post the device ID, the network name `YS…` in full, the MAC address or the Wi-Fi password. Cover the device-ID sticker in photos.
+  - type: input
+    id: app
+    attributes:
+      label: Official app and brand
+      placeholder: LED Space (iOS), brand on the backpack
+    validations:
+      required: true
+  - type: input
+    id: firmware
+    attributes:
+      label: Firmware string and model
+      description: "`ledpack info` prints them (lines `version` and `model`)."
+      placeholder: EXYW-A#GGMJXZ_V2.7.4#V08, server
+    validations:
+      required: true
+  - type: input
+    id: boards
+    attributes:
+      label: Board labels
+      description: Labels printed on the controller board and the panel, if you can see them.
+      placeholder: EX-YW-V01S02, P3.75-2121-32S-64X64-V1.2
+  - type: textarea
+    id: results
+    attributes:
+      label: Results
+      description: Which commands work and which do not. Include the error codes.
+    validations:
+      required: true

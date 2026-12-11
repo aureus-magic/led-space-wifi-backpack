@@ -1,0 +1,62 @@
+name: Bug report
+description: Report a problem with the driver or the documentation.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Remove personal data before you post output or photos: the device ID (`ledpack info`, the network name `YS…`, the sticker on the controller board), the MAC address (`get param_net`) and the Wi-Fi password (`get param_wifi`).
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. ledpack image photo.png
+        2. ...
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - macOS
+        - Linux
+        - Windows
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: os-version
+    attributes:
+      label: OS version and Python version
+      placeholder: macOS 26.3, Python 3.9.6
+    validations:
+      required: true
+  - type: input
+    id: driver-version
+    attributes:
+      label: Driver version
+      description: "`ledpack --version` prints it."
+      placeholder: "0.9.0"
+    validations:
+      required: true
+  - type: input
+    id: firmware
+    attributes:
+      label: Firmware string and model
+      description: "`ledpack info` prints them (lines `version` and `model`)."
+      placeholder: EXYW-A#GGMJXZ_V2.7.4#V08, server
+  - type: textarea
+    id: output
+    attributes:
+      label: Error message and output
+      description: The full output of the command, without the device ID.
+      render: text

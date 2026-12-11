@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Tests (${{ matrix.os }}, Python ${{ matrix.python }}${{ matrix.extras == '' && ', no Pillow' || '' }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          # the oldest supported Python, without the optional Pillow
+          - { os: ubuntu-24.04, python: "3.9", extras: "" }
+          - { os: ubuntu-24.04, python: "3.13", extras: "[images]" }
+          # one macOS job also covers the sips image path
+          - { os: macos-latest, python: "3.13", extras: "[images]" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -e ".${{ matrix.extras }}"
+      - name: Run tests
+        run: python -m unittest discover -s tests -v
+      - name: Check the installed command
+        run: ledpack --version

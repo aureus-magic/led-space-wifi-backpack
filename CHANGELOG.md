@@ -11,6 +11,17 @@ uses [Semantic Versioning](https://semver.org/).
 - Labeled photos of the controller board and of the front and back of the panel, in
   the README and on the [Hardware](docs/reference/hardware.md) page.
 
+### Fixed
+
+- Documentation, after the program of the backpack was read and analyzed:
+  - the holes of J4 are open, and J4 is the SWD port of the MCU;
+  - the functions of the button SW1;
+  - the refresh rate, about 83 Hz (computed);
+  - the serial link between the Wi-Fi module and the MCU runs at 230400 baud and limits the
+    transfer speed; the `baudrate` setting belongs to the port J5;
+  - the number on the antenna is 479500001, also in the photo of the panel.
+- Two links to GigaDevice documents that no longer answered.
+
 ## [0.9.0] - 2026-12-11
 
 First public release.

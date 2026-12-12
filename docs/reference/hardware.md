@@ -65,9 +65,9 @@ The controller board is the small board on the back of the panel.
 | D2 | Small diode marked `T4` | Probably a 1N4148WS | Inferred |
 | LED2 | Red LED | Power | Verified |
 | 3 LEDs | Blue, printed SMART, SOCKET, LINK | Wi-Fi status indicators | Verified (labels); Inferred (function) |
-| SW1 | Push button | Function not tested | - |
+| SW1 | Push button | Connects the MCU pin PA0 to ground. Held for 3 s while you switch the backpack on, it resets the settings, including the Wi-Fi password, to their defaults and removes all stored programs; the device ID stays. Held for 3 to 10 s during operation and then released, it shows information pages and test pictures | Verified (connection); Inferred (functions: read from the program of the backpack, not tried on it) |
 | J3 | Two pads | Function unknown | - |
-| J4 | Four pads, printed `G`, `JTCK`, `JTMS`, `3.3V` | SWD port of the MCU; the holes are filled with solder | Verified (labels); Inferred (function) |
+| J4 | Four pads, printed `G`, `JTCK`, `JTMS`, `3.3V` | SWD port of the MCU. The holes are open, not filled with solder | Verified |
 | J5 | Four pads, printed `G`, `RX3`, `TX3`, `3.3V` | UART of the MCU | Verified (labels); Inferred (function) |
 | LOG_TXD, LOG_RXD, GND | Three pads next to the Wi-Fi module | Log UART of the Wi-Fi module | Verified (labels); Datasheet (function) |
 
@@ -89,7 +89,7 @@ The panel's rear side carries the following parts. The drivers are labeled UR1-8
 | Sunmoon SM74HC04 | 1 (U3) | Inverter, six per package | SOP-14 | Verified (marking) |
 | R-EXT resistors | per driver group | Set the LED current | Codes `21B`, `35B`, `56B` for red, green, blue | Verified (groups 2, 3, 5) |
 | Capacitors | CD1 | Supply buffer | 220 µF; CD2 to CD5 are not populated | Verified |
-| Antenna | 1 | Wi-Fi | Flexible Molex 47950001 (2.4 and 5 GHz), glued to the panel | Verified |
+| Antenna | 1 | Wi-Fi | Flexible Molex 479500001 (2.4 and 5 GHz), glued to the panel | Verified |
 
 The marking on Q1 and U1 is not readable. They are assumed to match the other parts of the same kind (Inferred).
 
@@ -150,7 +150,7 @@ Buffers (SM245T?) ---> column drivers (24 x ICN2037BP) ---> LEDs
                   \--> row drivers (8 x TC7258GN, with SM74HC04) ---> LEDs
 ```
 
-The Wi-Fi module and the MCU talk over a UART (Inferred). See [How it works](../explanation/how-it-works.md) for what each stage does.
+The Wi-Fi module and the MCU talk over a UART at 230400 baud (Verified: read from the registers of the MCU). See [How it works](../explanation/how-it-works.md) for what each stage does.
 
 ## Power
 
@@ -194,8 +194,8 @@ Two forum threads describe the same type of backpack:
 
 | Part | Document | URL |
 |---|---|---|
-| GD32F105RBT6 | GD32F105xx datasheet, Rev 2.4 | <https://download.gigadevice.com/Datasheet/GD32F105xx%20Datasheet_Rev2.4.pdf> |
-| GD32F105RBT6 | GD32F10x user manual, Rev 3.0 | <https://download.gigadevice.com/User_Manual/GD32F10x_User_Manual_Rev3.0.pdf> |
+| GD32F105RBT6 | GD32F105xx datasheet, Rev 2.4 | <https://www.gd32mcu.com/data/documents/datasheet/GD32F105xx%20Datasheet_Rev2.4.pdf> |
+| GD32F105RBT6 | GD32F10x user manual, Rev 3.0 | <https://www.gd32mcu.com/data/documents/userManual/GD32F10x_User_Manual_Rev3.0.pdf> |
 | GD25Q127CSIG | GD25Q127C datasheet, Rev 2.3 (copy) | <https://cdn.components.ru/media/PDF/8036804.pdf> |
 | AFW121T | AFW121T datasheet, V3.0 (99IOT, Chinese) | <https://raw.githubusercontent.com/99iot/Data-book/HEAD/AFW121T%20CN%20V3.0.pdf> |
 | RTL8710BX | Realtek Ameba-Z datasheet (copy) | <https://atta.szlcsc.com/upload/public/pdf/source/20190617/C398719_085365C05BBAEC53C288C6F02C0146F8.pdf> |

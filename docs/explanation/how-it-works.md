@@ -32,7 +32,7 @@ Programs live in flash and survive a power loss. The brightness setting survives
 
 ## Where the time goes
 
-With the driver, a full 64 × 64 image takes about 0.5 s as a live window and about 1.3 s as a stored program; the official app needs about 2.2 s. Wi-Fi is not the bottleneck. Each frame costs about 55 ms in fixed time plus about 59 µs per byte, and the backpack can hold only one waiting frame while it processes another. Large chunks of 1024 B are therefore the most efficient. See [Transfer speed](transfer-speed.md) for the measurements (Verified).
+With the driver, a full 64 × 64 image takes about 0.5 s as a live window and about 1.3 s as a stored program; the official app needs about 2.2 s. The radio is not the bottleneck. Each frame costs about 55 ms in fixed time plus about 59 µs per byte. Of the time per byte, 43 µs are the serial link between the Wi-Fi module and the MCU, which runs at 230400 baud. The backpack can hold only one waiting frame while it processes another. Large chunks of 1024 B are therefore the most efficient. See [Transfer speed](transfer-speed.md) for the measurements (Verified).
 
 ## What you cannot read back
 

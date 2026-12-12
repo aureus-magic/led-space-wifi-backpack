@@ -48,7 +48,7 @@ These commands exist in the official app's protocol library, but this firmware r
 | Entry effects 11, 12 and 26 | Nothing visible within 4 s. They may be very slow. The driver does not accept them. |
 | Shortest animation frame time | Not measured. Delays of 50 ms and 100 ms worked. The real frame rate is unknown. |
 | Largest animation | Not measured. |
-| Refresh rate of the panel | Not measured. |
+| Refresh rate of the panel | About 83 Hz, computed from the timer settings in the program of the backpack. Not measured with an instrument. |
 | Wi-Fi station mode | Not tested. `get param_wifi` reports the mode `coe` (access point plus station) and the factory station settings: network `ledled`, password `12345678`. Whether the backpack joins such a network was not tested. |
 | Several screen-on periods in the daily timer | Not tested. The driver sends no timers, and the app library sends only one period. |
 | Weekday bits in the daily timer | The value `7f` (every day) works. Other days are not tested. |

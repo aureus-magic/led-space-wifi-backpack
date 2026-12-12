@@ -8,7 +8,7 @@ A 64 × 64 image at 5 bit planes and 3 channels is 7,680 B. It travels in 1024 B
 
 The cost of one frame (stop-and-wait) is about **55 ms fixed + about 59 µs per byte**. The fixed part dominates, so large chunks are always faster. The time is spent inside the backpack, not on the Wi-Fi link.
 
-Throughput with two frames in flight is about 16 KB/s: an image of 7,680 B plus about 460 B of headers passes in 0.51 s. A 115200 baud serial link would carry only 11.5 KB/s, so the link between the Wi-Fi module and the MCU is faster than that (Inferred).
+Throughput with two frames in flight is about 16 KB/s: an image of 7,680 B plus about 460 B of headers passes in 0.51 s. The upper limit is the serial link between the Wi-Fi module and the MCU: it runs at 230400 baud, which is 23 KB/s without any overhead.
 
 ## Chunk size
 
@@ -101,7 +101,7 @@ The protocol has no compression. The palette format `YSTP01` (1 bit per pixel pl
 2. For fast updates, use `ledpack live` with `--rect` for a small area and `--bits` for fewer colors. Up to 1024 B of data goes in one frame, for example 16 × 16 at 5 planes or 32 × 32 at 2 planes.
 3. Keep animations on the device as GIF programs with per-animation-frame delays instead of streaming frames.
 4. Do not send more than 5 bit planes and do not change the chunk size.
-5. Do not change the serial baud rate setting. The measurements show it is not the bottleneck, and a wrong value could leave the device unresponsive.
+5. Do not change the serial baud rate setting (`baudrate`, 115200). It belongs to the port J5, not to the link with the Wi-Fi module (Inferred from the program of the backpack), so it cannot make transfers faster, and a wrong value could leave the device unresponsive.
 
 ## See also
 

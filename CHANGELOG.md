@@ -10,6 +10,12 @@ uses [Semantic Versioning](https://semver.org/).
 
 - Labeled photos of the controller board and of the front and back of the panel, in
   the README and on the [Hardware](docs/reference/hardware.md) page.
+- Links to the repositories with the open firmware and with the images of the factory
+  firmware, in the README.
+
+### Removed
+
+- A link to a datasheet of the Wi-Fi chip that is not a public document.
 
 ### Fixed
 

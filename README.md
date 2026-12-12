@@ -156,6 +156,15 @@ offline tests run on Linux in CI. Windows is not tested. For details, see
 Reports from other units, firmware versions and operating systems are welcome. See
 [Contributing](CONTRIBUTING.md).
 
+## Related repositories
+
+| Repository | Use it for |
+|---|---|
+| [ledpack-firmware](https://github.com/aureus-magic/ledpack-firmware) | Open firmware for the same controller board, with its own driver, the tools to install it, and a technical comparison with the factory firmware. You need an SWD programmer |
+| [ledpack-factory-firmware](https://github.com/aureus-magic/ledpack-factory-firmware) | Images of the factory firmware `V2.7.4`, for repair and for the way back from the open firmware |
+
+The driver in this repository works only with the factory firmware.
+
 ## Related projects
 
 These projects target related backpacks:

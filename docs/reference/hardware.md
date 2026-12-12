@@ -198,7 +198,6 @@ Two forum threads describe the same type of backpack:
 | GD32F105RBT6 | GD32F10x user manual, Rev 3.0 | <https://www.gd32mcu.com/data/documents/userManual/GD32F10x_User_Manual_Rev3.0.pdf> |
 | GD25Q127CSIG | GD25Q127C datasheet, Rev 2.3 (copy) | <https://cdn.components.ru/media/PDF/8036804.pdf> |
 | AFW121T | AFW121T datasheet, V3.0 (99IOT, Chinese) | <https://raw.githubusercontent.com/99iot/Data-book/HEAD/AFW121T%20CN%20V3.0.pdf> |
-| RTL8710BX | Realtek Ameba-Z datasheet (copy) | <https://atta.szlcsc.com/upload/public/pdf/source/20190617/C398719_085365C05BBAEC53C288C6F02C0146F8.pdf> |
 | ICN2037BP | ICN2037 datasheet, V2.0 (English; copy) | <https://www.eagerled.com/wp-content/uploads/2024/04/ICN2037_datasheet_EN_2017_V2.0.pdf> |
 | TC7258GN | TC7258GN datasheet (Fine Made, Chinese) | <https://www.alldatasheet.com/datasheet-pdf/download/1147194/FUMAN/TC7258GN.html> |
 | TC7258GN (twin) | TC7258E datasheet, same pinout and truth table | <https://atta.szlcsc.com/upload/public/pdf/source/20170814/C126213_1502678416616885991.pdf> |
